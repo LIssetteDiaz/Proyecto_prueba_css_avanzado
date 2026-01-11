@@ -1,0 +1,111 @@
+.header {
+    grid-area: a;
+}
+
+.navbar, .footer{
+    background-color: rgb(203, 186, 161);
+}
+
+.text_color{
+    color: rgb(71, 64, 52);
+    font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+    background-color: #8b5e34;
+    color: #fff!important;
+    border-radius: 5px;
+}
+
+.navbar .nav-link {
+    font-weight: bold!important;
+    color: #8b5e34!important;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1050;
+}
+
+.main {
+    grid-area: c;
+    background-color: #f3ecdb;
+}
+
+body {
+    background-color: #f3ecdb;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section {
+    max-width: 600px;
+    margin: 60px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #5a4632;
+}
+
+.btn-cafe {
+    background-color: #c4a484;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-cafe:hover {
+    background-color: #a88b6a;
+}
+
+.footer {
+    grid-area: d;
+}
+
+.logo_principal{
+    width: 40px;
+}
+
+.imagen-inicio{
+    width: 200px;
+}
+
+.grid-container{
+    height: 100vh;
+    display: grid;
+    gap: 5px;
+    grid-template-rows: 55px 1fr 50px;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "a a a a"
+    "c c c c"
+    "d d d d";
+}
+
+@media (max-width: 992px) {
+  .cards-container .card {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 576px){
+
+    .grid-container{
+        height: 100vh;
+        display: grid;
+        gap: 5px;
+        grid-template-rows: 55px 1fr 50px;
+        grid-template-columns: 200px 1fr;
+        grid-template-areas: 
+        "a a a a"
+        "c c c c"
+        "d d d d";
+    }
+
+}

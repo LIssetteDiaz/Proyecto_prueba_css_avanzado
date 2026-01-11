@@ -1,0 +1,145 @@
+.header {
+    grid-area: a;
+}
+
+.navbar, .sidebar, .footer{
+    background-color: rgb(203, 186, 161);
+}
+
+.navbar .nav-link:hover {
+    background-color: #8b5e34;
+    color: #fff!important;
+    border-radius: 5px;
+}
+
+.navbar .nav-link {
+    font-weight: bold!important;
+    color: #8b5e34!important;
+}
+
+.btn-agregar:hover {
+    font-weight: bold!important;
+    color: #8b5e34!important;
+    background-color: #fff;
+    border-color: #8b5e34;
+}
+
+.btn-agregar {
+    background-color: #8b5e34;
+    color: #fff!important;
+    border-radius: 5px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #8b5e34;
+    color: #fff!important;
+    border-radius: 5px;
+}
+
+.sidebar .nav-link {
+    font-weight: bold!important;
+    color: #8b5e34!important;
+}
+
+.sidebar {
+    grid-area: b;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1050;
+}
+
+.main {
+    grid-area: c;
+    background-color: #f3ecdb;
+    display: flex;
+}
+
+.footer {
+    grid-area: d;
+}
+
+.dropdown-filter, .ordenar-por {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-filtro, .dropdown-menu {
+    background-color: #fff;
+    width: 98%;
+    text-align: center;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;        
+    gap: 1rem;              
+    margin: 10px;
+}
+
+.cards-container .card {
+    flex: 0 0 calc(33.333% - 1rem); 
+}
+
+.logo_principal{
+    width: 40px;
+}
+
+.grid-container{
+    height: 100vh;
+    display: grid;
+    gap: 5px;
+    grid-template-rows: 55px 1fr 50px;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "a a a a"
+    "b c c c"
+    "d d d d";
+}
+
+@media (max-width: 992px) {
+  .cards-container .card {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 576px){
+    .sidebar{
+        display: none;
+    }
+
+    .grid-container{
+        height: 100vh;
+        display: grid;
+        gap: 5px;
+        grid-template-rows: 55px 1fr 50px;
+        grid-template-columns: 200px 1fr;
+        grid-template-areas: 
+        "a a a a"
+        "c c c c"
+        "d d d d";
+    }
+
+    .cards-container .card {
+        flex: 0 0 100%;
+    }
+}
+
+.card-img-top {
+  filter: grayscale(100%);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  filter: grayscale(0%);
+  transform: scale(1.03);
+}
+
+.card {
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
